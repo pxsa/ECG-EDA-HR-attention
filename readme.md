@@ -4,6 +4,8 @@ Evaluating attention-based fusion of cardiac and electrodermal information using
 
 The study compares classical models, a multilayer perceptron (MLP), and compact attention models using participant-separated evaluation on **59 participants**.
 
+### I would publish the code after my paper get published ;)
+
 ## Results
 
 | Model / Input | Balanced Accuracy |
